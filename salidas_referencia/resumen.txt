@@ -1,0 +1,297 @@
+Sustitución de registros 2016-2021: 216 códigos viejos enlazados con 304 códigos nuevos ({'administracion': 53, 'licenciatura': 234, 'par': 17})
+Panel de oferta: 23,318 filas programa-año; 2,507 programas
+Panel de inserción: 5,974 filas programa-cohorte 2019-2022
+grupo
+administracion     887
+licenciatura      1173
+par                447
+
+=== COMPONENTE A: series descriptivas 2013-2023 ===
+
+A1_series_grupos
+         grupo  anio  programas  primer_curso  matriculados  graduados  programas_indice_2014  primer_curso_indice_2014  matriculados_indice_2014  graduados_indice_2014
+administracion  2013        532       63243.0      214709.0    30115.0                 93.170                    93.463                    95.075                 95.021
+administracion  2014        571       67666.0      225831.0    31693.0                100.000                   100.000                   100.000                100.000
+administracion  2015        598       74672.0      239014.0    33701.0                104.729                   110.354                   105.838                106.336
+administracion  2016        633       97837.0      254489.0    38188.0                110.858                   144.588                   112.690                120.493
+administracion  2017        649       90372.0      260059.0    42452.0                113.660                   133.556                   115.156                133.948
+administracion  2018        658       83312.0      259734.0    45352.0                115.236                   123.122                   115.013                143.098
+administracion  2019        676       82813.0      257821.0    47521.0                118.389                   122.385                   114.165                149.942
+administracion  2020        703       84154.0      254036.0    46052.0                123.117                   124.367                   112.489                145.307
+administracion  2021        695       92088.0      261664.0    56116.0                121.716                   136.092                   115.867                177.061
+administracion  2022        679       89559.0      258245.0    54859.0                118.914                   132.355                   114.353                173.095
+administracion  2023        658       85562.0      250165.0    54773.0                115.236                   126.448                   110.775                172.824
+  licenciatura  2013        564       42652.0      145295.0    18914.0                 99.121                    97.323                    94.732                 99.799
+  licenciatura  2014        569       43825.0      153375.0    18952.0                100.000                   100.000                   100.000                100.000
+  licenciatura  2015        551       45006.0      158550.0    20656.0                 96.837                   102.695                   103.374                108.991
+  licenciatura  2016        570       48330.0      161958.0    22025.0                100.176                   110.280                   105.596                116.215
+  licenciatura  2017        645       48488.0      157366.0    22210.0                113.357                   110.640                   102.602                117.191
+  licenciatura  2018        721       40742.0      151957.0    23992.0                126.714                    92.965                    99.075                126.593
+  licenciatura  2019        751       44354.0      146223.0    24552.0                131.986                   101.207                    95.337                129.548
+  licenciatura  2020        763       41233.0      142857.0    21616.0                134.095                    94.086                    93.142                114.057
+  licenciatura  2021        765       44870.0      152617.0    22748.0                134.446                   102.384                    99.506                120.030
+  licenciatura  2022        749       45514.0      156658.0    22923.0                131.634                   103.854                   102.141                120.953
+  licenciatura  2023        730       52513.0      162634.0    23124.0                128.295                   119.824                   106.037                122.014
+           par  2013        304       15145.0       54521.0     6100.0                 95.899                    90.315                    95.917                101.127
+           par  2014        317       16769.0       56842.0     6032.0                100.000                   100.000                   100.000                100.000
+           par  2015        333       17010.0       59250.0     6162.0                105.047                   101.437                   104.236                102.155
+           par  2016        344       21186.0       63356.0     6176.0                108.517                   126.340                   111.460                102.387
+           par  2017        351       21455.0       67589.0     6933.0                110.726                   127.944                   118.907                114.937
+           par  2018        369       22931.0       72681.0     7566.0                116.404                   136.746                   127.865                125.431
+           par  2019        381       22896.0       75042.0     8110.0                120.189                   136.538                   132.019                134.450
+           par  2020        399       22532.0       76248.0     7935.0                125.868                   134.367                   134.140                131.548
+           par  2021        395       22589.0       82328.0     9186.0                124.606                   134.707                   144.837                152.288
+           par  2022        392       22542.0       83425.0     9844.0                123.659                   134.427                   146.766                163.196
+           par  2023        384       22864.0       84665.0    10860.0                121.136                   136.347                   148.948                180.040
+
+A4_cierres
+         grupo                          tipo  E0 hasta 2015  E1 2016-2017  E2 2018-2019  E3 2020-2023  activos_2013
+administracion        cierre sin sustitución             34            29            15            60           532
+administracion sustituido por registro nuevo              0            13            10            13           532
+  licenciatura        cierre sin sustitución             28            41            91            55           564
+  licenciatura sustituido por registro nuevo              0            12           103            53           564
+           par        cierre sin sustitución              9            11             7            14           304
+           par sustituido por registro nuevo              0             5             5             2           304
+
+A6_insercion
+ cohorte          grupo  programas  graduados  cotizantes_t1  tasa_cotizacion_t1  ibc_medio_smmlv  prop_mas_1_5_smmlv
+    2019 administracion      591.0    47585.0        30255.0               0.636            2.204               0.586
+    2019   licenciatura      512.0    24694.0        12481.0               0.505            1.725               0.413
+    2019            par      311.0     8113.0         3199.0               0.394            2.211               0.574
+    2020 administracion      611.0    46103.0        30520.0               0.662            2.257               0.622
+    2020   licenciatura      518.0    21767.0        10754.0               0.494            1.709               0.430
+    2020            par      319.0     7940.0         3511.0               0.442            2.206               0.590
+    2021 administracion      629.0    56276.0        37894.0               0.673            2.280               0.617
+    2021   licenciatura      560.0    22919.0        12253.0               0.535            1.785               0.448
+    2021            par      338.0     9200.0         4398.0               0.478            2.239               0.590
+    2022 administracion      644.0    54973.0        36463.0               0.663            2.156               0.581
+    2022   licenciatura      597.0    23393.0        12707.0               0.543            1.763               0.448
+    2022            par      344.0     9860.0         4739.0               0.481            2.203               0.582
+
+=== B_eventos_par_log_primer_curso ===
+R1 tendencias previas 2010-2013: F = 0.60, p = 0.669; celdas = 274, N = 3836
+ anio   beta    ee   li95   ls95  pct_aprox
+ 2010  0.262 0.200 -0.130  0.654     29.948
+ 2011  0.115 0.164 -0.206  0.436     12.204
+ 2012  0.114 0.183 -0.245  0.473     12.046
+ 2013  0.021 0.108 -0.190  0.231      2.077
+ 2015 -0.049 0.133 -0.310  0.212     -4.762
+ 2016 -0.273 0.157 -0.580  0.034    -23.881
+ 2017 -0.186 0.165 -0.509  0.137    -16.978
+ 2018 -0.382 0.160 -0.697 -0.068    -31.761
+ 2019 -0.750 0.254 -1.248 -0.253    -52.781
+ 2020 -0.681 0.237 -1.147 -0.216    -49.407
+ 2021 -0.477 0.242 -0.951 -0.003    -37.928
+ 2022 -0.499 0.231 -0.951 -0.046    -39.277
+ 2023 -0.417 0.241 -0.890  0.056    -34.101
+           termino   coef    ee     p
+lic_E1 (2016-2017) -0.307 0.152 0.044
+lic_E2 (2018-2019) -0.643 0.219 0.003
+lic_E3 (2020-2023) -0.596 0.218 0.006
+
+=== B_eventos_par_programas ===
+R1 tendencias previas 2010-2013: F = 0.41, p = 0.799; celdas = 274, N = 3836
+ anio   beta    ee   li95   ls95  pct_aprox
+ 2010  0.171 0.159 -0.141  0.484        NaN
+ 2011  0.131 0.117 -0.098  0.360        NaN
+ 2012  0.148 0.118 -0.083  0.379        NaN
+ 2013  0.098 0.086 -0.070  0.267        NaN
+ 2015 -0.262 0.122 -0.501 -0.022        NaN
+ 2016 -0.259 0.162 -0.577  0.059        NaN
+ 2017  0.109 0.177 -0.239  0.456        NaN
+ 2018  0.374 0.224 -0.065  0.812        NaN
+ 2019  0.431 0.267 -0.092  0.954        NaN
+ 2020  0.324 0.266 -0.198  0.846        NaN
+ 2021  0.375 0.339 -0.289  1.039        NaN
+ 2022  0.311 0.322 -0.320  0.943        NaN
+ 2023  0.279 0.341 -0.390  0.948        NaN
+           termino   coef    ee     p
+lic_E1 (2016-2017) -0.123 0.139 0.377
+lic_E2 (2018-2019)  0.354 0.197 0.073
+lic_E3 (2020-2023)  0.274 0.272 0.313
+
+=== B_eventos_par_log_matriculados ===
+R1 tendencias previas 2010-2013: F = 0.53, p = 0.715; celdas = 274, N = 3836
+ anio   beta    ee   li95   ls95  pct_aprox
+ 2010  0.129 0.119 -0.104  0.363     13.800
+ 2011  0.100 0.113 -0.121  0.321     10.563
+ 2012  0.085 0.096 -0.103  0.272      8.819
+ 2013  0.073 0.054 -0.032  0.179      7.601
+ 2015 -0.120 0.067 -0.251  0.011    -11.298
+ 2016 -0.217 0.131 -0.474  0.041    -19.495
+ 2017 -0.339 0.164 -0.661 -0.018    -28.787
+ 2018 -0.449 0.216 -0.871 -0.026    -36.146
+ 2019 -0.670 0.239 -1.139 -0.201    -48.824
+ 2020 -0.799 0.278 -1.344 -0.254    -55.020
+ 2021 -0.821 0.259 -1.327 -0.314    -55.984
+ 2022 -0.863 0.265 -1.382 -0.343    -57.794
+ 2023 -0.856 0.272 -1.390 -0.322    -57.513
+           termino   coef    ee     p
+lic_E1 (2016-2017) -0.323 0.146 0.027
+lic_E2 (2018-2019) -0.604 0.225 0.007
+lic_E3 (2020-2023) -0.879 0.264 0.001
+
+=== B_eventos_administracion_log_primer_curso ===
+R1 tendencias previas 2010-2013: F = 1.21, p = 0.329; celdas = 200, N = 2800
+ anio   beta    ee   li95  ls95  pct_aprox
+ 2010  0.484 0.367 -0.235 1.203     62.227
+ 2011  0.368 0.210 -0.044 0.780     44.490
+ 2012  0.073 0.170 -0.259 0.406      7.617
+ 2013 -0.115 0.176 -0.460 0.231    -10.851
+ 2015 -0.053 0.078 -0.206 0.100     -5.184
+ 2016 -0.159 0.147 -0.448 0.130    -14.703
+ 2017  0.034 0.169 -0.297 0.364      3.452
+ 2018  0.048 0.183 -0.311 0.407      4.887
+ 2019  0.011 0.253 -0.485 0.507      1.076
+ 2020  0.151 0.264 -0.367 0.668     16.245
+ 2021  0.249 0.264 -0.269 0.767     28.269
+ 2022  0.229 0.260 -0.280 0.738     25.741
+ 2023  0.360 0.264 -0.158 0.879     43.402
+           termino   coef    ee     p
+lic_E1 (2016-2017) -0.189 0.189 0.319
+lic_E2 (2018-2019) -0.097 0.234 0.679
+lic_E3 (2020-2023)  0.121 0.255 0.635
+
+=== B_eventos_administracion_programas ===
+R1 tendencias previas 2010-2013: F = 5.15, p = 0.003; celdas = 200, N = 2800
+ anio   beta    ee   li95   ls95  pct_aprox
+ 2010  3.886 1.620  0.711  7.062        NaN
+ 2011  3.087 1.139  0.855  5.319        NaN
+ 2012  2.770 0.910  0.987  4.553        NaN
+ 2013  1.364 0.686  0.019  2.709        NaN
+ 2015 -1.069 0.530 -2.108 -0.030        NaN
+ 2016 -2.208 0.829 -3.833 -0.584        NaN
+ 2017 -2.344 0.992 -4.288 -0.400        NaN
+ 2018 -2.223 0.978 -4.141 -0.306        NaN
+ 2019 -2.692 1.122 -4.891 -0.493        NaN
+ 2020 -3.586 1.515 -6.555 -0.617        NaN
+ 2021 -3.289 1.454 -6.138 -0.440        NaN
+ 2022 -2.811 1.192 -5.147 -0.474        NaN
+ 2023 -2.171 1.116 -4.358  0.016        NaN
+           termino   coef    ee     p
+lic_E1 (2016-2017) -3.949 1.477 0.008
+lic_E2 (2018-2019) -4.131 1.553 0.008
+lic_E3 (2020-2023) -4.637 1.895 0.014
+
+=== B_eventos_administracion_log_matriculados ===
+R1 tendencias previas 2010-2013: F = 0.51, p = 0.730; celdas = 200, N = 2800
+ anio   beta    ee   li95  ls95  pct_aprox
+ 2010  0.328 0.344 -0.347 1.003     38.854
+ 2011  0.106 0.142 -0.174 0.385     11.135
+ 2012  0.018 0.093 -0.165 0.201      1.816
+ 2013  0.027 0.040 -0.051 0.105      2.742
+ 2015 -0.081 0.053 -0.184 0.022     -7.817
+ 2016 -0.122 0.117 -0.351 0.106    -11.517
+ 2017 -0.175 0.159 -0.487 0.138    -16.039
+ 2018 -0.036 0.177 -0.382 0.310     -3.517
+ 2019 -0.032 0.199 -0.423 0.359     -3.157
+ 2020 -0.063 0.228 -0.511 0.385     -6.120
+ 2021  0.136 0.227 -0.308 0.581     14.570
+ 2022  0.130 0.225 -0.310 0.571     13.897
+ 2023  0.195 0.262 -0.318 0.709     21.586
+           termino   coef    ee     p
+lic_E1 (2016-2017) -0.215 0.178 0.226
+lic_E2 (2018-2019) -0.100 0.223 0.654
+lic_E3 (2020-2023)  0.033 0.258 0.897
+
+=== COMPONENTE C: inserción (WLS por graduados, EE agrupados por IES) ===
+   comparacion    resultado                             ecuacion               termino    coef     ee      p    li95    ls95  efecto_minimo_detectable    n
+           par         tasa              (2) brecha condicionada                   lic  0.0995 0.0177 0.0000  0.0649  0.1341                    0.0494 1958
+           par         tasa (3) acreditación, cohortes 2021-2022                   lic  0.0804 0.0191 0.0000  0.0430  0.1179                    0.0535 1028
+           par         tasa (3) acreditación, cohortes 2021-2022            acreditado -0.0005 0.0228 0.9824 -0.0452  0.0442                    0.0639 1028
+           par         tasa (3) acreditación, cohortes 2021-2022        lic:acreditado  0.0378 0.0265 0.1528 -0.0140  0.0897                    0.0741 1028
+           par         tasa                (4) EF programa, Post              lic:post -0.0072 0.0166 0.6629 -0.0398  0.0253                    0.0465 1958
+           par         tasa                       (5) exposición                lic_E1  0.0931 0.0216 0.0000  0.0509  0.1354                    0.0604 1958
+           par         tasa                       (5) exposición                lic_E2  0.1043 0.0171 0.0000  0.0707  0.1379                    0.0480 1958
+           par         tasa                       (5) exposición                lic_E3  0.1024 0.0256 0.0001  0.0522  0.1526                    0.0717 1958
+           par         tasa    (2b) heterogeneidad por modalidad        lic_presencial  0.0969 0.0186 0.0000  0.0605  0.1333                    0.0520 1958
+           par         tasa    (2b) heterogeneidad por modalidad lic_distancia_virtual  0.1458 0.0572 0.0108  0.0337  0.2580                    0.1602 1958
+           par    ibc_medio              (2) brecha condicionada                   lic -0.2546 0.0492 0.0000 -0.3511 -0.1582                    0.1378 1953
+           par    ibc_medio (3) acreditación, cohortes 2021-2022                   lic -0.2088 0.0652 0.0014 -0.3366 -0.0811                    0.1825 1026
+           par    ibc_medio (3) acreditación, cohortes 2021-2022            acreditado  0.1084 0.0783 0.1666 -0.0452  0.2619                    0.2194 1026
+           par    ibc_medio (3) acreditación, cohortes 2021-2022        lic:acreditado -0.0893 0.0839 0.2869 -0.2537  0.0751                    0.2348 1026
+           par    ibc_medio                (4) EF programa, Post              lic:post -0.0180 0.0283 0.5257 -0.0734  0.0375                    0.0792 1953
+           par    ibc_medio                       (5) exposición                lic_E1 -0.3308 0.0639 0.0000 -0.4560 -0.2057                    0.1788 1953
+           par    ibc_medio                       (5) exposición                lic_E2 -0.1524 0.0508 0.0027 -0.2519 -0.0528                    0.1423 1953
+           par    ibc_medio                       (5) exposición                lic_E3 -0.2418 0.0555 0.0000 -0.3506 -0.1330                    0.1554 1953
+           par    ibc_medio    (2b) heterogeneidad por modalidad        lic_presencial -0.2503 0.0504 0.0000 -0.3491 -0.1515                    0.1411 1953
+           par    ibc_medio    (2b) heterogeneidad por modalidad lic_distancia_virtual -0.3326 0.1417 0.0189 -0.6102 -0.0549                    0.3966 1953
+           par prop_mas_1_5              (2) brecha condicionada                   lic -0.0430 0.0192 0.0250 -0.0806 -0.0054                    0.0538 1953
+           par prop_mas_1_5 (3) acreditación, cohortes 2021-2022                   lic -0.0300 0.0261 0.2503 -0.0811  0.0211                    0.0730 1026
+           par prop_mas_1_5 (3) acreditación, cohortes 2021-2022            acreditado  0.0387 0.0264 0.1428 -0.0131  0.0904                    0.0739 1026
+           par prop_mas_1_5 (3) acreditación, cohortes 2021-2022        lic:acreditado -0.0208 0.0311 0.5034 -0.0818  0.0402                    0.0871 1026
+           par prop_mas_1_5                (4) EF programa, Post              lic:post -0.0065 0.0179 0.7157 -0.0416  0.0285                    0.0501 1953
+           par prop_mas_1_5                       (5) exposición                lic_E1 -0.0743 0.0224 0.0009 -0.1182 -0.0304                    0.0627 1953
+           par prop_mas_1_5                       (5) exposición                lic_E2  0.0064 0.0229 0.7784 -0.0385  0.0514                    0.0642 1953
+           par prop_mas_1_5                       (5) exposición                lic_E3 -0.0415 0.0251 0.0980 -0.0906  0.0076                    0.0701 1953
+           par prop_mas_1_5    (2b) heterogeneidad por modalidad        lic_presencial -0.0483 0.0195 0.0134 -0.0866 -0.0100                    0.0547 1953
+           par prop_mas_1_5    (2b) heterogeneidad por modalidad lic_distancia_virtual  0.0518 0.0656 0.4299 -0.0767  0.1802                    0.1836 1953
+administracion         tasa              (2) brecha condicionada                   lic -0.0911 0.0146 0.0000 -0.1197 -0.0625                    0.0408 3490
+administracion         tasa (3) acreditación, cohortes 2021-2022                   lic -0.1020 0.0138 0.0000 -0.1291 -0.0749                    0.0387 1812
+administracion         tasa (3) acreditación, cohortes 2021-2022            acreditado -0.0424 0.0174 0.0147 -0.0765 -0.0083                    0.0487 1812
+administracion         tasa (3) acreditación, cohortes 2021-2022        lic:acreditado  0.0809 0.0259 0.0018  0.0301  0.1316                    0.0725 1812
+administracion         tasa                (4) EF programa, Post              lic:post  0.0262 0.0114 0.0223  0.0037  0.0486                    0.0320 3490
+administracion         tasa                       (5) exposición                lic_E1 -0.0600 0.0206 0.0036 -0.1003 -0.0197                    0.0576 3490
+administracion         tasa                       (5) exposición                lic_E2 -0.1092 0.0170 0.0000 -0.1425 -0.0759                    0.0476 3490
+administracion         tasa                       (5) exposición                lic_E3 -0.0932 0.0184 0.0000 -0.1292 -0.0572                    0.0515 3490
+administracion         tasa    (2b) heterogeneidad por modalidad        lic_presencial -0.0985 0.0169 0.0000 -0.1316 -0.0655                    0.0472 3490
+administracion         tasa    (2b) heterogeneidad por modalidad lic_distancia_virtual -0.0779 0.0240 0.0012 -0.1251 -0.0308                    0.0673 3490
+administracion    ibc_medio              (2) brecha condicionada                   lic -0.4816 0.0618 0.0000 -0.6027 -0.3606                    0.1729 3468
+administracion    ibc_medio (3) acreditación, cohortes 2021-2022                   lic -0.3646 0.0704 0.0000 -0.5027 -0.2266                    0.1972 1802
+administracion    ibc_medio (3) acreditación, cohortes 2021-2022            acreditado  0.3671 0.0686 0.0000  0.2326  0.5017                    0.1922 1802
+administracion    ibc_medio (3) acreditación, cohortes 2021-2022        lic:acreditado -0.2599 0.0836 0.0019 -0.4236 -0.0961                    0.2339 1802
+administracion    ibc_medio                (4) EF programa, Post              lic:post  0.0259 0.0287 0.3654 -0.0302  0.0821                    0.0802 3468
+administracion    ibc_medio                       (5) exposición                lic_E1 -0.4660 0.0706 0.0000 -0.6043 -0.3276                    0.1977 3468
+administracion    ibc_medio                       (5) exposición                lic_E2 -0.3492 0.0460 0.0000 -0.4394 -0.2589                    0.1289 3468
+administracion    ibc_medio                       (5) exposición                lic_E3 -0.5465 0.0744 0.0000 -0.6924 -0.4006                    0.2084 3468
+administracion    ibc_medio    (2b) heterogeneidad por modalidad        lic_presencial -0.4411 0.0594 0.0000 -0.5576 -0.3247                    0.1664 3468
+administracion    ibc_medio    (2b) heterogeneidad por modalidad lic_distancia_virtual -0.5521 0.0927 0.0000 -0.7337 -0.3704                    0.2595 3468
+administracion prop_mas_1_5              (2) brecha condicionada                   lic -0.1797 0.0340 0.0000 -0.2464 -0.1129                    0.0953 3468
+administracion prop_mas_1_5 (3) acreditación, cohortes 2021-2022                   lic -0.1520 0.0360 0.0000 -0.2226 -0.0815                    0.1008 1802
+administracion prop_mas_1_5 (3) acreditación, cohortes 2021-2022            acreditado  0.0845 0.0181 0.0000  0.0490  0.1199                    0.0506 1802
+administracion prop_mas_1_5 (3) acreditación, cohortes 2021-2022        lic:acreditado -0.0275 0.0310 0.3738 -0.0882  0.0332                    0.0867 1802
+administracion prop_mas_1_5                (4) EF programa, Post              lic:post  0.0114 0.0144 0.4260 -0.0167  0.0396                    0.0403 3468
+administracion prop_mas_1_5                       (5) exposición                lic_E1 -0.1659 0.0289 0.0000 -0.2225 -0.1093                    0.0809 3468
+administracion prop_mas_1_5                       (5) exposición                lic_E2 -0.1114 0.0231 0.0000 -0.1566 -0.0662                    0.0646 3468
+administracion prop_mas_1_5                       (5) exposición                lic_E3 -0.2150 0.0435 0.0000 -0.3003 -0.1296                    0.1219 3468
+administracion prop_mas_1_5    (2b) heterogeneidad por modalidad        lic_presencial -0.1582 0.0270 0.0000 -0.2110 -0.1053                    0.0755 3468
+administracion prop_mas_1_5    (2b) heterogeneidad por modalidad lic_distancia_virtual -0.2170 0.0513 0.0000 -0.3177 -0.1164                    0.1438 3468
+
+=== R1b_eventos_familias_con_par ===
+R1 tendencias previas 2010-2013: F = 0.74, p = 0.574; celdas = 248, N = 3472
+ anio   beta    ee   li95   ls95  pct_aprox
+ 2010  0.349 0.223 -0.088  0.787     41.828
+ 2011  0.174 0.175 -0.168  0.517     19.061
+ 2012  0.175 0.192 -0.201  0.551     19.122
+ 2013  0.068 0.101 -0.129  0.266      7.080
+ 2015 -0.059 0.139 -0.331  0.213     -5.719
+ 2016 -0.255 0.171 -0.591  0.080    -22.539
+ 2017 -0.181 0.180 -0.534  0.172    -16.543
+ 2018 -0.312 0.176 -0.657  0.033    -26.799
+ 2019 -0.667 0.259 -1.174 -0.159    -48.670
+ 2020 -0.632 0.251 -1.123 -0.141    -46.827
+ 2021 -0.394 0.244 -0.873  0.086    -32.532
+ 2022 -0.416 0.234 -0.874  0.042    -34.042
+ 2023 -0.331 0.243 -0.807  0.145    -28.181
+           termino   coef    ee     p
+lic_E1 (2016-2017) -0.336 0.169 0.047
+lic_E2 (2018-2019) -0.607 0.225 0.007
+lic_E3 (2020-2023) -0.561 0.220 0.011
+
+=== ROBUSTEZ ===
+            prueba                                                                            detalle    coef     ee      p    n    li95    ls95
+              Base                                        Ecuación (2), pares disciplinares, tasa t+1  0.0995 0.0177 0.0000 1958  0.0649  0.1341
+        R2 Placebo    200 reasignaciones de «licenciatura» dentro de cada familia; p empírico = 0.000  0.0016 0.0163 0.0000 1958 -0.0305  0.0336
+       R3 Pandemia                               Excluye la cohorte 2019 (vinculación medida en 2020)  0.0939 0.0193 0.0000 1487  0.0562  0.1317
+         R4 Umbral                                                                 Mínimo 1 graduados  0.0996 0.0170 0.0000 2870  0.0662  0.1330
+         R4 Umbral                                                                 Mínimo 5 graduados  0.0990 0.0171 0.0000 2337  0.0654  0.1326
+         R4 Umbral                                                                Mínimo 20 graduados  0.1009 0.0201 0.0000 1377  0.0614  0.1403
+         R4 Umbral                                                                Mínimo 50 graduados  0.0678 0.0266 0.0110  503  0.0155  0.1200
+        R5 Errores                                                      EE agrupados por departamento  0.0995 0.0263 0.0002 1958  0.0480  0.1510
+R6/R11 Comparación                 Administración (inserción mayoritariamente privada; primer empleo) -0.0911 0.0146 0.0000 3490 -0.1197 -0.0625
+  R7 Supervivencia                                           Excluye programas que entraron en cierre  0.1126 0.0206 0.0000 1349  0.0722  0.1530
+     R8 Definición                                      Solo licenciaturas del NBC de Educación (313)  0.0990 0.0177 0.0000 1930  0.0643  0.1337
+ R8b Tasa truncada                                                                 Tasa truncada en 1  0.0995 0.0177 0.0000 1958  0.0649  0.1341
+     R9 Fraccional Logit fraccional (Papke y Wooldridge); efecto marginal promedio; coef. logit 0.429  0.0985 0.0179 0.0000 1958  0.0634  0.1337
+          R10 Post                                                           Post = solo cohorte 2022  0.0044 0.0160 0.7815 1958 -0.0269  0.0357
+   R12 Sustitución               Ecuación (4) con efecto fijo de linaje (código viejo + código nuevo) -0.0070 0.0156 0.6557 1958 -0.0376  0.0237

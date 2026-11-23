@@ -1,0 +1,66 @@
+indicador,encuesta,momento,educacion,resto,n_educ_expandido
+Trabajando (% de todos),2014,1,85.2,77.6,19667
+Trabajando (% de todos),2014,3,81.0,83.7,16195
+Trabajando (% de todos),2014,5,88.4,85.6,14499
+Trabajando (% de todos),2015,1,79.0,75.4,19278
+Trabajando (% de todos),2015,3,79.2,81.7,19800
+Trabajando (% de todos),2015,5,88.9,86.0,16158
+Trabajando (% de todos),2016,1,74.5,72.6,21125
+Trabajando (% de todos),2016,3,80.3,76.4,21812
+Trabajando (% de todos),2016,5,84.0,79.8,16376
+Empleado del gobierno (% de ocupados),2014,1,33.0,15.6,17623
+Empleado del gobierno (% de ocupados),2014,3,39.0,19.0,14194
+Empleado del gobierno (% de ocupados),2014,5,53.1,19.9,13214
+Empleado del gobierno (% de ocupados),2015,1,29.1,14.9,15412
+Empleado del gobierno (% de ocupados),2015,3,47.5,14.1,16272
+Empleado del gobierno (% de ocupados),2015,5,50.5,16.7,14433
+Empleado del gobierno (% de ocupados),2016,1,32.7,11.7,16227
+Empleado del gobierno (% de ocupados),2016,3,45.1,14.6,18053
+Empleado del gobierno (% de ocupados),2016,5,52.0,14.1,14071
+Independiente (% de ocupados),2014,1,14.4,20.1,17623
+Independiente (% de ocupados),2014,3,12.1,19.6,14194
+Independiente (% de ocupados),2014,5,12.5,21.3,13214
+Independiente (% de ocupados),2015,1,15.4,18.7,15412
+Independiente (% de ocupados),2015,3,12.6,20.2,16272
+Independiente (% de ocupados),2015,5,12.6,19.9,14433
+Independiente (% de ocupados),2016,1,15.9,20.0,16227
+Independiente (% de ocupados),2016,3,15.0,20.4,18053
+Independiente (% de ocupados),2016,5,12.4,22.1,14071
+Prestación de servicios (% de empleados),2014,1,22.3,17.4,14642
+Prestación de servicios (% de empleados),2014,3,25.4,19.6,12286
+Prestación de servicios (% de empleados),2014,5,13.4,17.8,11232
+Prestación de servicios (% de empleados),2015,1,21.6,17.7,12918
+Prestación de servicios (% de empleados),2015,3,17.0,14.6,13922
+Prestación de servicios (% de empleados),2015,5,18.1,14.3,12297
+Prestación de servicios (% de empleados),2016,1,19.5,15.0,13349
+Prestación de servicios (% de empleados),2016,3,21.4,14.7,15234
+Prestación de servicios (% de empleados),2016,5,15.5,14.1,12252
+Término indefinido (% de empleados),2014,1,23.0,51.4,14642
+Término indefinido (% de empleados),2014,3,28.4,54.0,12286
+Término indefinido (% de empleados),2014,5,45.1,57.6,11232
+Término indefinido (% de empleados),2015,1,24.8,54.0,12918
+Término indefinido (% de empleados),2015,3,40.8,57.5,13922
+Término indefinido (% de empleados),2015,5,43.3,59.4,12297
+Término indefinido (% de empleados),2016,1,28.6,55.3,13349
+Término indefinido (% de empleados),2016,3,37.3,57.2,15234
+Término indefinido (% de empleados),2016,5,37.3,58.5,12252
+Trabaja en el sector Educación (% de empleados),2014,1,80.5,9.8,14642
+Trabaja en el sector Educación (% de empleados),2014,3,80.3,10.2,12286
+Trabaja en el sector Educación (% de empleados),2014,5,83.0,11.1,11232
+Trabaja en el sector Educación (% de empleados),2015,1,81.1,7.5,12918
+Trabaja en el sector Educación (% de empleados),2015,3,83.2,9.4,13922
+Trabaja en el sector Educación (% de empleados),2015,5,79.1,12.5,12297
+Trabaja en el sector Educación (% de empleados),2016,1,70.3,7.5,15936
+Trabaja en el sector Educación (% de empleados),2016,3,76.4,8.7,17942
+Trabaja en el sector Educación (% de empleados),2016,5,83.2,10.2,13990
+Empleo directamente relacionado con la carrera (%),2014,1,90.5,74.4,14642
+Empleo directamente relacionado con la carrera (%),2014,3,91.7,78.5,12286
+Empleo directamente relacionado con la carrera (%),2014,5,94.4,81.0,11232
+Empleo directamente relacionado con la carrera (%),2015,1,86.2,71.1,12918
+Empleo directamente relacionado con la carrera (%),2015,3,87.8,74.2,13922
+Empleo directamente relacionado con la carrera (%),2015,5,90.1,78.4,12297
+Empleo directamente relacionado con la carrera (%),2016,1,82.4,73.3,13349
+Empleo directamente relacionado con la carrera (%),2016,3,86.7,72.6,15234
+Empleo directamente relacionado con la carrera (%),2016,5,90.1,78.2,12252
+"Ya venía trabajando al graduarse (M1, %)",2014,1,56.2,62.5,14642
+"Ya venía trabajando al graduarse (M1, %)",2016,1,26.2,25.5,40142

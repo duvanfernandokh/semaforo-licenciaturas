@@ -1,0 +1,11 @@
+descargas/*/*
+crudo/
+datos/intermedio/
+datos/bases_depuradas/
+datos/graduados/
+datos/matriculados/
+datos/primer_curso/
+datos/ibc/
+datos/*.xlsx
+salidas/
+__pycache__/
