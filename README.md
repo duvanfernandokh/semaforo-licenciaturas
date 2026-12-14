@@ -1,80 +1,95 @@
-# Código y datos de replicación
+# Licenciaturas en Colombia · 2013–2023
 
 **Régimen diferencial de acreditación y práctica pedagógica en las licenciaturas colombianas, 2013-2023: oferta, acreditación y vinculación laboral de los licenciados frente a otros profesionales**
 
-Duvan Fernando Caleño Henao. Policy paper, trabajo de grado de la Maestría en Economía y Política de la Educación, Universidad Externado de Colombia, 2026. Asesora: Ángela Yanixa Duarte Pacheco.
+Duvan Fernando Caleño Henao · Maestría en Economía y Política de la Educación, Universidad Externado de Colombia · 2026
 
-Este paquete reproduce todas las cifras propias del documento principal y de sus anexos a partir de los archivos públicos del SNIES y del Observatorio Laboral para la Educación (OLE). Los archivos de origen se descargaron en noviembre de 2026. Ningún paso modifica a mano los archivos de origen.
+[Documento](documentos/Policy_paper.pdf) · [Anexos](documentos/Anexos.pdf) · [Presentación](documentos/Presentacion.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24456140) · [Replicación](REPLICACION.md)
 
-## Estructura
+## Ejecutar el tablero
 
-```
-ejecutar_todo.py        corre todas las etapas en orden y deja el registro en salidas/registro_ejecucion.txt
-requirements.txt        librerías de Python
-codigo/                 guiones de Python (config.py fija todas las rutas)
-stata/                  analisis_policy_paper.do: réplica de las estimaciones en Stata
-descargas/              archivos tal como los publica el MEN (snies/, ole/, tablero/, encuestas/)
-datos/                  bases depuradas, paneles y fuentes anteriores al régimen (se generan, salvo fuentes_previas/)
-salidas/                resultados: Resultados_policy_paper.xlsx (una hoja por tabla), CSV y figuras
-salidas_referencia/     resultados de la ejecución que sustenta el documento, para comparar
-```
+En la raíz, con Python 3.12 y un entorno virtual nuevo, ejecute lo siguiente.
 
-## Cómo reproducir
+~~~sh
+python -m pip install -r requirements.txt
+python -m streamlit run tablero/app.py
+~~~
 
-1. Instale Python 3.11 o superior y las librerías: `pip install -r requirements.txt`.
-2. Descargue las bases: `python ejecutar_todo.py --etapas descarga`. Si un portal rechaza la descarga automática, el guion imprime la dirección; guarde el archivo en la carpeta indicada sin cambiarle el nombre.
-3. Para el Anexo 11, guarde además a mano, desde el tablero y las tablas de salida del Observatorio:
-   - `descargas/tablero/Tasa_de_Cotizantes_2014-2019.xlsx` (tablero de vinculación laboral: tasa de cotizantes e ingreso).
-   - `descargas/encuestas/enc2014.xlsx`, `enc2015.xlsx` y `enc2016.xls` (tablas de salida de las encuestas de seguimiento a graduados, pregrado).
+Abra http://localhost:8501. Las dependencias de raíz y tablero son idénticas. Para regenerar las estimaciones use un entorno aparte con replicacion.txt y REPLICACION.md. El tablero consulta datos/paneles y salidas_referencia de forma explícita. Los resultados calculados en salidas no sustituyen la edición pública automáticamente.
 
-   Si no están, se usan los CSV ya extraídos que trae `datos/fuentes_previas/`.
-4. Ejecute `python ejecutar_todo.py`. La depuración es la etapa más larga y ocupa unos 6 GB de disco. Para repetir solo el análisis: `python ejecutar_todo.py --etapas analisis`.
-5. Stata (opcional): ajuste la ruta `global raiz` al inicio de `stata/analisis_policy_paper.do`, ejecútelo y luego corra `python ejecutar_todo.py --etapas stata`, que compara cada coeficiente con el de Python. Los paneles que lee el .do vienen incluidos en `datos/paneles/`, de modo que Stata puede correrse sin repetir la depuración. En Stata/BE ponga `global reghdfe 1` (requiere `ssc install reghdfe` y `ssc install ftools`).
+## Publicar en Streamlit Community Cloud
 
-Para guardar los datos en otra carpeta, defina la variable de entorno `PP_RAIZ` con la ruta de la raíz del proyecto.
+El paquete contiene la actualización completa para la rama main del [repositorio](https://github.com/duvanfernandokh/semaforo-licenciaturas). Se comparó con el commit 8265aec70efbc58312edeb6411a6ed2df298b8e9. No incluye credenciales. Revise los tres PDF antes de hacerlos públicos. La exportación de Word omite comentarios y puede cambiar saltos de página.
 
-## Etapas y guiones
+### 1. Actualizar GitHub desde Windows
 
-| Etapa | Guion | Qué produce | Dónde se usa |
-|---|---|---|---|
-| descarga | `descargar_bases.py` | 35 archivos del SNIES y del OLE y `descargas/registro_descargas.csv` (fecha y tamaño de cada archivo) | Anexo 2 |
-| depuración | `reparar_391574.py`, `leer_391574.py` | copia legible del archivo de primer curso 2000-2013 cuando llega truncado | Anexo 2 |
-| | `depurar_snies.py`, `depurar_ole.py` | lectura de cada archivo en formato largo único, con controles de lectura | Anexo 2 |
-| | `consolidar_bases.py` | bases depuradas 01 a 07, control de calidad y diccionario | Anexo 2 |
-| | `consolidar_graduados.py`, `consolidar_matriculados.py`, `consolidar_primer_curso.py`, `consolidar_ibc.py` | bases únicas 2000/2001-2023 y IBC 2020-2023 (parquet, csv y dta) con validaciones | Anexo 2 |
-| | `excel_*.py` | libros de Excel con las hojas que lee el análisis | Anexo 2 |
-| fuentes previas | `parse_tablero_ole.py`, `parse_encuestas_ole.py` | CSV del tablero (rangos 2014-2016, tasas 2017-2023) y de las encuestas 2014-2016 | Anexo 11 |
-| | `stock_tablero.py`, `validar_tablero.py` | acervo por grupo y validación del tablero frente a las bases por programa | Anexo 11 |
-| análisis | `analisis_policy_paper.py` | paneles de oferta e inserción; componente A; ecuación (1); ecuaciones (2) a (5); pruebas R1 a R12 | Resultados 1, 3, 4 y 5; Anexos 1 y 4 |
-| | `pruebas_adicionales.py` | errores en dos vías, bootstrap wild por departamento (semilla fija) y variante por campos CINE | Resultado 5; Anexo 1 |
-| | `semaforo.py` | semáforo por familia disciplinar | Anexo 7 |
-| | `campos.py` | brecha y cambio de las licenciaturas frente a cada campo amplio de la CINE; serie agregada 2018-2022 | Resultado 2, Figura 3; Anexo 8 |
-| | `acreditacion_exposicion.py` | acervo de acreditadas, cobertura y asociación con la inserción por grupo de exposición | Anexo 8 (A8.5) |
-| | `antes_despues.py` | ecuación (6), cohortes 2011-2022 a igual antigüedad; compendio 2007-2014; tablero; encuestas | Resultado 4; Anexo 11 |
-| | `figuras_semaforo.py` | figuras de los semáforos por campo y por familia | Figura 3; Anexo 7 |
-| stata | `comparar_stata_python.py` | `salidas/stata/comparacion_stata_python.csv` | réplica |
+Necesita Git y permiso de escritura. Guarde Licenciaturas_Externado.zip en una carpeta vacía, abra PowerShell allí y ejecute el bloque. El control de versión evita sobrescribir novedades que se hayan incorporado después de esta entrega.
 
-## Ecuaciones
+~~~powershell
+Expand-Archive -LiteralPath .\Licenciaturas_Externado.zip -DestinationPath .\entrega
+git clone --branch main https://github.com/duvanfernandokh/semaforo-licenciaturas.git
+Set-Location .\semaforo-licenciaturas
+if ((git rev-parse HEAD) -ne "8265aec70efbc58312edeb6411a6ed2df298b8e9") { throw "La rama cambió. Compare los archivos antes de integrar la entrega." }
+Get-ChildItem -LiteralPath ..\entrega -Force | Copy-Item -Destination . -Recurse -Force
+git add --all
+git diff --cached --stat
+~~~
 
-- (1) Estudio de eventos de la oferta, celdas grupo × familia × departamento, 2010-2023, referencia 2014, errores agrupados por departamento.
-- (2) Brecha condicionada de vinculación, salario de enganche y proporción con más de 1,5 SMMLV; programas con 10 o más graduados, cohortes 2019-2022; mínimos cuadrados ponderados por graduados, efecto fijo de familia, errores agrupados por institución.
-- (3) Acreditación e interacción con licenciatura, cohortes 2021-2022.
-- (4) Cambio de la brecha en las cohortes 2021-2022 con efectos fijos de programa (λ).
-- (5) Grupos de exposición E1, E2 y E3.
-- (6) Cohortes 2011-2022 a igual antigüedad desde el grado, cortes 2020-2023, referencia 2015-2016.
+Confirme que aparecen tablero/app.py, tablero/modelo.py, tablero/colombia.json, .streamlit/config.toml, los dos requirements.txt, documentos y descargas/sumas_verificacion.csv. Si el cambio es correcto, publique con su cuenta de GitHub.
 
-El archivo de Stata estima (1) a (6), la comparación con cada campo, la acreditación por grupo de exposición y cinco pruebas de robustez sobre los mismos paneles que construye Python (`datos/paneles/`). Usa `regress` con efectos fijos como indicadoras, para que la corrección de grados de libertad coincida con la de statsmodels. **El archivo .do no se ha ejecutado en Stata**: los resultados de referencia son los de Python, y `comparar_stata_python.py` informa cualquier diferencia. Pueden diferir levemente los valores p de la prueba conjunta de tendencias previas y el error estándar del modelo fraccional; los coeficientes deben coincidir.
+~~~powershell
+git commit -m "Amplía el tablero de licenciaturas y publica los recursos del estudio"
+git push origin main
+~~~
 
-## Fuentes y advertencias
+Si main exige revisión, cree una rama con git switch -c tablero-publico, publique con git push -u origin tablero-publico y fusione la solicitud de cambios desde GitHub. No fuerce la actualización de main.
 
-- SNIES, bases consolidadas: `https://snies.mineducacion.gov.co/1778/articles-<número>_recurso.<ext>`; OLE, bases y anexos de IBC: `https://ole.mineducacion.gov.co/1769/articles-<número>_recurso_1.xlsx`. La lista completa de números está en `descargar_bases.py`.
-- `datos/fuentes_previas/compendio_2016_educacion.csv` se transcribió de las Tablas 8.29, 8.30, 8.42 y 8.43 del *Compendio estadístico de la educación superior colombiana* (MEN, 2016), cohortes 2007-2014.
-- `datos/fuentes_previas/indicadores_educacion.csv` reúne los indicadores de las encuestas de seguimiento que usa el Anexo 11, extraídos de `encuestas_largo.csv`.
-- Los resultados son asociaciones condicionadas y no efectos causales; las limitaciones están en la sección A1.8 de los anexos.
+### 2. Crear la aplicación
 
-## Tablero web del semáforo
+1. Ingrese en [Streamlit Community Cloud](https://share.streamlit.io/) y conecte la cuenta de GitHub con acceso al repositorio. Si ya hay un despliegue de esta rama y archivo, consulte sus registros después del push y evite duplicarlo.
+2. Seleccione **Create app** y la opción de desplegar desde GitHub. Use estos valores.
 
-`tablero/app.py` publica el semáforo por campo y por familia, con el umbral de materialidad ajustable, y la comparación de cohortes a igual antigüedad. Lee `salidas/` si se ejecutó el código y, si no, `salidas_referencia/`.
+| Campo | Valor |
+|---|---|
+| Repository | duvanfernandokh/semaforo-licenciaturas |
+| Branch | main |
+| Main file path | tablero/app.py |
+| Advanced settings → Python | 3.12 |
+| Secrets | Vacío |
+| App URL | Deje el valor automático o elija un subdominio disponible |
 
-- En el equipo: `pip install -r tablero/requirements.txt` y luego `streamlit run tablero/app.py`.
-- En internet: en Streamlit Community Cloud, cree una aplicación desde este repositorio, rama `main`, con `tablero/app.py` como archivo principal.
+3. Pulse **Deploy** y espere a que termine la instalación. En la configuración de uso compartido confirme el acceso público. Copie la URL asignada por Streamlit.
+4. En una ventana privada sin sesión, abra el enlace. Verifique Inicio, el mapa de licenciaturas de 2023, las 42 filas de la serie de oferta sin filtros, el cambio del semáforo y las descargas CSV, XLSX y PDF. Si aparece una pantalla de acceso, revise la visibilidad. El estado del servidor por sí solo no demuestra que todas las vistas funcionen.
+5. Tras verificar el enlace puede añadirlo al campo Website del repositorio.
+
+[Guía de despliegue](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) · [Visibilidad](https://docs.streamlit.io/deploy/streamlit-community-cloud/share-your-app)
+
+## Lectura y cobertura
+
+- Los filtros laterales se conservan entre vistas. Vacío significa todas las categorías. El mapa usa un grupo y un periodo dentro de la selección. La opción Campos CINE dirige al universo ampliado en Explorador. Las series históricas nacionales no permiten filtros individuales.
+- Las tablas por programa y los resúmenes tienen botones propios. Para tablas grandes active Preparar Excel. El XLSX lleva diccionario. El CSV mantiene una única tabla. Los archivos de Repositorio son completos.
+- Las estimaciones de referencia se consultan sin reestimación. La ec. 1 omite 2014. La ec. 6 por etapas omite 2015–16. La especificación anual de pares usa 2016. Los valores p wild solo se muestran donde el archivo los proporciona. Los modelos no sustentan una atribución causal pura.
+- La geometría es una simplificación de [Natural Earth, Admin 1, escala 1:10m](https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_1_states_provinces.zip), de dominio público. Los valores son exclusivamente los del proyecto. Las 33 unidades incluyen Bogotá. PDET se define según codigo/consolidar_bases.py. La pertenencia departamental no determina elegibilidad municipal.
+- El tablero conserva las decisiones del procesamiento original, incluidos ceros de cotizantes sin enlace en el panel. Los años históricos agregados no sustituyen cortes OLE por programa.
+
+## Importar actualizaciones
+
+Cargar CSV admite UTF-8 con separador coma o punto y coma y punto decimal. No incluya datos personales. Tamaño máximo 35 MB. Se valida el archivo en memoria y se visualiza por separado. No se modifica la edición de referencia. Los filtros de categorías se conservan y el control temporal del archivo admite años posteriores.
+
+Cada fila representa un programa y un periodo. Los campos comunes son codigo_programa, codigo_ies, grupo, lic, familia, depto_prog_arm, pdet_oferta y graduados. Oferta requiere además anio y matriculados. Inserción requiere cohorte, cotizantes, tasa e ibc_medio. La tasa se expresa como razón. Con cero cotizantes se acepta IBC vacío. Use las plantillas de la vista para ver los encabezados y los nombres departamentales. Los campos de modalidad, exposición, acreditación y distribución de ingresos son opcionales. La acreditación previa a 2021 se rechaza. No se regeneran ecuaciones con archivos alternativos.
+
+## Pruebas
+
+~~~sh
+python tests/calculos.py
+python tests/smoke.py
+python tests/controles.py
+~~~
+
+Las pruebas comparan las series con A1 y A6, comprueban señales originales y sensibilidad, validan esquema y descargas, recorren secciones y comprueban indicadores y modelos. SHA256.csv registra los archivos de esta distribución, excluyendo el propio manifiesto. descargas/sumas_verificacion.csv identifica los insumos fuente de la replicación, disponibles por separado.
+
+## Diseño editorial
+
+La navegación reproduce la estructura en bloques de la referencia visual suministrada. Los verdes #00522c, #4d7b19 y #78b92f se tomaron de la [hoja de estilos del portal del Externado](https://pattern-lab-externado-prod.web.app/css/style.css?ver=2.66.2). El fondo marfil y los matices claros son ajustes editoriales. Esta es una aplicación académica del autor. No es un portal oficial de la Universidad.
+
+En documentos se incluye la Figura 2 extraída del documento original y las vistas del semáforo con los umbrales de 5 puntos y 0,25 SMMLV. Las imágenes son estáticas y mantienen la clasificación de referencia.

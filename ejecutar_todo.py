@@ -50,7 +50,7 @@ def etapas():
         previas.append(('parse_encuestas_ole.py', [], {}))
     previas += [('stock_tablero.py', [], {}), ('validar_tablero.py', [], {})]
     return {
-        'descarga': [('descargar_bases.py', [], {})],
+        'descarga': [('descargar_bases.py', [], {}), ('verificar_descargas.py', [], {})],
         'depuracion': reparar_si_hace_falta() + [
             ('depurar_snies.py', [], {}),
             # los archivos 2000-2013 de matriculados y primer curso se leen también desde 2000 (series largas)
@@ -73,6 +73,7 @@ def etapas():
             ('acreditacion_exposicion.py', [], {}),    # acreditación por grupo de exposición (A8.5)
             ('antes_despues.py', [], {}),              # ecuación (6) y fuentes anteriores al régimen (Anexo 11)
             ('figuras_semaforo.py', [], {}),           # Figura 3 y figura del Anexo 7
+            ('pruebas_revision.py', [], {}),           # pruebas de la revisión de diciembre de 2026 (Anexo 1, A1.6 y A1.7)
         ],
         'stata': [('comparar_stata_python.py', [], {})],
     }

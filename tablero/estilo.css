@@ -1,0 +1,44 @@
+:root{--bosque:#00522c;--hoja:#78b92f;--papel:#f3f3eb;--tinta:#111a14}
+[data-testid=stAppViewContainer], [data-testid=stApp],section[data-testid=stSidebar],header[data-testid=stHeader]{background:var(--papel)}
+.block-container{max-width:1520px;padding:4.3rem clamp(24px,4vw,74px) 5rem 2.1rem}
+[data-testid=stSidebarUserContent]{padding:1rem 1.25rem 4rem 1.7rem}
+[data-testid=stSidebar] [data-testid=stRadio] [role=radiogroup]{gap:2px}
+[data-testid=stSidebar] [role=radiogroup] label{background:#c5e490;color:var(--tinta);margin:0;width:100%;padding:9px 18px;border-radius:80px;transition:background .15s;min-height:43px;align-items:center}
+[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(-n+2){background:#00522c;color:white}
+[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(3),[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(4),[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(5){background:#aada68}
+[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(6),[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(7){background:#4d7b19;color:white}
+[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(8){background:#dee3a8}
+[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(3),[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(6){margin-top:32px;position:relative}
+[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(3):before,[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(6):before{position:absolute;left:9px;top:-21px;color:#36483d;font:11px monospace;letter-spacing:.12em;content:"ANÁLISIS"}
+[data-testid=stSidebar] [role=radiogroup] label:nth-of-type(6):before{content:"DATOS Y MÉTODO"}
+[data-testid=stSidebar] [role=radiogroup] label>div:first-child{position:absolute;opacity:0;width:1px}
+[data-testid=stSidebar] [role=radiogroup] label>div:last-child{padding:0}
+[data-testid=stSidebar] [role=radiogroup] label p{font:700 16px/1.3 Arial,sans-serif;color:inherit;letter-spacing:-.025em}
+[data-testid=stSidebar] [role=radiogroup] label:has(input:checked){box-shadow:inset 0 0 0 3px #101b12;background:#d9edb7;color:#071c10}
+[data-testid=stSidebar] [role=radiogroup] label:is(:hover,:focus-within){outline:2px solid #193924;outline-offset:1px}
+.kicker,.navhead{font:500 12px/1.5 'Courier New',monospace;color:#31543c;text-transform:uppercase;letter-spacing:.11em}
+.navhead{margin-left:8px;font-size:11px;margin-bottom:-8px}
+h1,.hero h1{font-family:Arial,sans-serif!important;font-weight:800!important;letter-spacing:-.065em!important;color:#0c140e!important;line-height:1!important;font-size:clamp(42px,4.6vw,76px)!important;padding:0 0 12px!important}
+h2,h3{font-family:Arial,sans-serif!important;letter-spacing:-.038em!important;color:var(--bosque)!important}
+.hero{padding:3px 0 12px}
+.hero h1{font-size:clamp(48px,6.9vw,114px)!important;line-height:.98!important}
+.hero h1 span{color:var(--bosque)}
+.hero p{font:400 clamp(23px,2.15vw,37px)/1.18 Georgia,serif;letter-spacing:-.032em;max-width:890px;margin:18px 0 22px}
+.byline{font:600 15px/1.6 Arial,sans-serif;color:var(--bosque)}
+[data-testid=stMetric]{border-top:2px solid var(--bosque);padding:12px 0}
+[data-testid=stMetricValue]{color:var(--bosque);font-weight:bold;letter-spacing:-.055em}
+[data-testid=stDownloadButton] button,[data-testid=stButton] button{border-radius:40px;border-color:#4d7b19;color:#00522c}
+.figura{overflow:auto;background:white;border-radius:12px;padding:12px 14px}
+.sem{border-collapse:collapse;width:100%;font:15px Arial,sans-serif;color:#141c1f}
+.sem td,.sem th{padding:10px 7px;border:none!important;border-bottom:1px solid #dfe4db!important;text-align:right;white-space:nowrap}
+.sem th{background:#e2edda;text-align:center;font-weight:700}
+.sem tr:first-child th{background:#00522c;color:white;padding:12px 6px}
+.sem .izq{text-align:left}.sem .total{font-weight:bold;background:#e4f2d0}
+.sem svg,.leyenda svg{vertical-align:middle;margin-right:6px}.leyenda span{margin-right:15px}.leyenda{font:14px Arial,sans-serif;margin:15px 0 4px}
+@media(max-width:780px){.block-container{padding:4rem 1.15rem 3rem}.hero h1{font-size:clamp(39px,10vw,58px)!important}.kicker{font-size:10px}.hero p{font-size:24px}}
+[data-testid=stSidebar] [role=radiogroup] label:not(:has(input:checked)):is(:nth-of-type(1),:nth-of-type(2),:nth-of-type(6),:nth-of-type(7)) p{color:#fff!important}
+[data-testid=stSidebar] [role=radiogroup] label:has(input:checked) p{color:#101b12!important}
+[data-testid=stSidebar] [role=radiogroup] label:has(input:checked):hover{outline:none}
+[data-testid=stSidebar] [data-testid=stSidebarUserContent]{padding:1rem .2rem 3rem .5rem}
+[data-testid=stHeader] [data-testid=stToolbarActions]{display:none}
+.sem td.n{color:#31543c;text-align:center}
